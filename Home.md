@@ -4,4 +4,4 @@ This is a personal assistant aiming to help you with various activities performe
 
 ## Points to cover in beginning 
 1. Database for storing the house budgets. - Firebase
-2. Speech Recognition in Python.
+2. Using Google Assistant to perform and record actions. - DialogFlow
